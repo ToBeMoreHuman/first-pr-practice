@@ -13,6 +13,6 @@ A small Python function to demonstrate the workflow:
 
 ```python
 def add(a, b):
-    """Retun the sum of a and b."""
+    """Return the sum of a and b."""
     return a + b
 ```
